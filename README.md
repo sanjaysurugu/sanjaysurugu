@@ -1,16 +1,66 @@
-## Hi there 👋
+# Online Event Management System
 
-<!--
-**sanjaysurugu/sanjaysurugu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Project Description
 
-Here are some ideas to get you started:
+This project is a web-based Event Management System developed to manage events online. Users can register, login, create events, and view upcoming events.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies Used
+
+* HTML
+* CSS
+* JavaScript
+* Node.js
+* Express.js
+* MongoDB
+
+## Features
+
+* User Registration
+* User Login
+* Create Event
+* View Events
+* Event Management Dashboard
+
+## Project Structure
+
+```
+event-management-system
+│
+├── server.js
+├── models
+├── routes
+├── public
+└── package.json
+```
+
+## Installation
+
+1. Clone the repository
+
+```
+git clone https://github.com/sanjaysusugu/event-management-system.git
+```
+
+2. Install dependencies
+
+```
+npm install
+```
+
+3. Run the server
+
+```
+node server.js
+```
+
+## Future Improvements
+
+* Payment gateway
+* Ticket booking
+* Email notifications
+* Admin dashboard
+
+## Author
+
+Surugu Sanjaykumar
+(B.Tech Artificial intelligence meachine learning)
